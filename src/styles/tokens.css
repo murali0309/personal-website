@@ -1,0 +1,19 @@
+:root {
+  --color-page: #f4f4f5;
+  --color-surface: #ffffff;
+  --color-text: #111827;
+  --color-muted: #6b7280;
+  --color-accent: #6d28d9;
+  --color-accent-soft: #f3e8ff;
+  --color-accent-border: #e9d5ff;
+  --color-button-secondary: #f9fafb;
+  --color-button-secondary-border: #e5e7eb;
+  --color-button-secondary-text: #111827;
+  --color-pill-border: #e5e7eb;
+  --shadow-card: 0 18px 40px rgba(17, 24, 39, 0.08);
+  --radius-card: 32px;
+  --radius-badge: 22px;
+  --radius-pill: 999px;
+  --space-page: 1.5rem;
+  --font-sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
