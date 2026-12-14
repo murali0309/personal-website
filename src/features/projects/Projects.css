@@ -1,0 +1,15 @@
+.projects {
+  min-height: 0;
+  height: 100%;
+  padding: var(--space-card);
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.projects__label {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}

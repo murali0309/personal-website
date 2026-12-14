@@ -1,7 +1,4 @@
 .app {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 100svh;
-  padding: var(--space-page);
+  height: 100svh;
+  overflow: hidden;
 }
