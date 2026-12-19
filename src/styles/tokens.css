@@ -11,9 +11,11 @@
   --color-button-secondary-text: #111827;
   --color-pill-border: #e5e7eb;
   --shadow-card: 0 18px 40px rgba(17, 24, 39, 0.08);
-  --radius-card: 32px;
-  --radius-badge: 22px;
+  --radius-card: var(--space-card);
+  --radius-badge: var(--space-card);
   --radius-pill: 999px;
   --space-page: 1.5rem;
+  --space-card: 0.75rem;
+  --space-card-gap: 0.5rem;
   --font-sans: system-ui, 'Segoe UI', Roboto, sans-serif;
 }
