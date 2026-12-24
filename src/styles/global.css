@@ -1,3 +1,9 @@
+@import '@fontsource/inter/latin-400.css';
+@import '@fontsource/space-grotesk/latin-500.css';
+@import '@fontsource/space-grotesk/latin-600.css';
+@import '@fontsource/space-grotesk/latin-700.css';
+@import '@fontsource/space-mono/latin-400.css';
+@import '@fontsource/archivo-black/latin-400.css';
 @import './tokens.css';
 
 *,
@@ -6,19 +12,20 @@
   box-sizing: border-box;
 }
 
-html,
-body,
-#root {
-  height: 100%;
-  overflow: hidden;
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 body {
   margin: 0;
-  font-family: var(--font-sans);
-  line-height: 1.5;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
   color: var(--color-text);
   background: var(--color-page);
+  -webkit-font-smoothing: antialiased;
 }
 
 button,
@@ -28,4 +35,33 @@ a {
 
 a {
   color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent-strong);
+  outline-offset: 3px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--wrap-max);
+  margin: 0 auto;
+  padding-left: var(--space-wrap);
+  padding-right: var(--space-wrap);
+}
+
+.card {
+  padding: var(--space-card-y) var(--space-card-x);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.section-label {
+  margin: 0;
+  color: var(--color-accent-strong);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }

@@ -1,26 +1,32 @@
-import introGradient from '../../assets/intro-gradient.png'
 import { introData } from './introData'
 import './Intro.css'
 
 function Intro() {
-  return (
-    <section className="intro" aria-labelledby="intro-name">
-      <div className="intro__card">
-        <div className="intro__top">
-          <div className="intro__badge" aria-hidden="true">
-            <img
-              className="intro__badge-image"
-              src={introGradient}
-              alt=""
-            />
-          </div>
-        </div>
+  const { label, name, headline, intro, primaryAction, secondaryAction } =
+    introData
 
-        <div className="intro__copy">
-          <h1 id="intro-name">{introData.name}</h1>
-          <p className="intro__headline">{introData.headline}</p>
-          <p className="intro__text">{introData.intro}</p>
-        </div>
+  return (
+    <section id="intro" className="intro card" aria-labelledby="intro-name">
+      <p className="section-label">{label}</p>
+      <h1 id="intro-name" className="intro__name">
+        {name}
+      </h1>
+      <p className="intro__headline">{headline}</p>
+      <p className="intro__text">{intro}</p>
+
+      <div className="intro__actions">
+        <a
+          className="intro__button intro__button--primary"
+          href={primaryAction.href}
+        >
+          {primaryAction.label} <span aria-hidden="true">→</span>
+        </a>
+        <a
+          className="intro__button intro__button--secondary"
+          href={secondaryAction.href}
+        >
+          {secondaryAction.label}
+        </a>
       </div>
     </section>
   )
