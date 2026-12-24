@@ -1,6 +1,9 @@
 export const introData = {
+  label: 'Intro',
   name: 'Murali B',
-  headline: 'Junior Full-Stack & Web Developer',
+  headline: 'Frontend Developer · MSc Computer Science graduate',
   intro:
-    'MSc Computer Science graduate building clean web apps with React, TypeScript and Python — with a background in 3D and an interest in creative tools.',
+    'I build clean, accessible websites and apps with React, TypeScript and AI tools.',
+  primaryAction: { label: 'View projects', href: '#projects' },
+  secondaryAction: { label: 'Contact me', href: '#contact' },
 } as const

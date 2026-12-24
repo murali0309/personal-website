@@ -1,70 +1,75 @@
-.intro {
-  display: flex;
-  justify-content: center;
-  width: 100%;
-  min-height: 0;
-  flex-shrink: 1;
-}
-
-.intro__card {
-  width: 100%;
-  padding: var(--space-card);
-  background: var(--color-surface);
-  border-radius: var(--radius-card);
-  box-shadow: var(--shadow-card);
-}
-
-.intro__top {
-  display: flex;
-  width: 100%;
-  margin-bottom: clamp(1rem, 3vh, 3.25rem);
-}
-
-.intro__badge {
-  position: relative;
-  overflow: hidden;
-  width: 100%;
-  height: clamp(5.5rem, 16vh, 9.5rem);
-  border-radius: var(--radius-badge);
-  container-type: size;
-}
-
-.intro__badge-image {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 100cqh;
-  height: 100cqw;
-  object-fit: cover;
-  transform: translate(-50%, -50%) rotate(90deg);
-}
-
-.intro__copy h1 {
-  margin: 0 0 0.35rem;
-  font-size: clamp(2rem, 6vw, 2.35rem);
-  line-height: 1.1;
+.intro__name {
+  margin: 16px 0 0;
+  font-family: var(--font-display);
+  font-size: 50px;
   font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
 }
 
 .intro__headline {
-  margin: 0 0 1rem;
-  color: var(--color-accent);
-  font-size: 1.05rem;
+  margin: 14px 0 0;
+  color: var(--color-accent-strong);
+  font-family: var(--font-display);
+  font-size: 17px;
   font-weight: 600;
 }
 
 .intro__text {
-  margin: 0;
-  color: var(--color-muted);
-  font-size: 1rem;
+  margin: 10px 0 0;
+  font-size: 15.5px;
+  line-height: 1.7;
 }
 
-@media (max-width: 480px) {
-  .intro__card {
-    padding: var(--space-card);
+.intro__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.intro__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 46px;
+  padding: 0 20px;
+  border: 1px solid;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.intro__button--primary {
+  border-color: var(--color-accent-strong);
+  background: var(--color-accent-strong);
+  color: #ffffff;
+}
+
+.intro__button--secondary {
+  border-color: var(--color-border-strong);
+  background: transparent;
+  color: var(--color-text);
+}
+
+@media (max-width: 767px) {
+  .intro__name {
+    font-size: 42px;
   }
 
-  .intro__top {
-    margin-bottom: 2.25rem;
+  .intro__headline {
+    font-size: 15.5px;
+  }
+
+  .intro__text {
+    font-size: 15px;
+  }
+
+  .intro__button {
+    height: 44px;
+    padding: 0 16px;
+    font-size: 14px;
   }
 }

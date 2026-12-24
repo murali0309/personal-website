@@ -2,7 +2,7 @@ import LandingPage from './features/landing/LandingPage'
 
 function App() {
   return (
-    <main className="app">
+    <main>
       <LandingPage />
     </main>
   )
