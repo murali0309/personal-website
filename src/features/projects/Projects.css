@@ -30,11 +30,6 @@
   background: var(--color-surface);
 }
 
-.project-card:has(.project-card__link:focus-visible) {
-  outline: 2px solid var(--color-accent-strong);
-  outline-offset: 3px;
-}
-
 .project-card__thumb {
   height: 250px;
   border-bottom: 1px solid var(--color-border);
@@ -66,7 +61,6 @@
   height: 100%;
 }
 
-/* Pixel picture icon, 36 x 28 px, drawn from solid blocks. */
 .project-card__pic {
   display: block;
   width: 36px;
@@ -141,15 +135,20 @@
   text-decoration: none;
 }
 
-.project-card__link:focus-visible {
-  outline: none;
-}
-
 /* Stretches the title link over the whole card so the card has one tab stop. */
 .project-card__link::after {
   content: '';
   position: absolute;
   inset: 0;
+}
+
+.project-card__link:focus-visible {
+  outline: none;
+}
+
+.project-card__link:focus-visible::after {
+  outline: 2px solid var(--color-accent-strong);
+  outline-offset: 3px;
 }
 
 .project-card__summary {

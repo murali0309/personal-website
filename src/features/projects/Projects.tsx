@@ -3,7 +3,7 @@ import { projects } from './projectsData'
 import './Projects.css'
 
 function Projects() {
-  const count = `${projects.length} ${projects.length === 1 ? 'project' : 'projects'}`
+  const countLabel = `${projects.length} ${projects.length === 1 ? 'project' : 'projects'}`
 
   return (
     <section
@@ -15,7 +15,7 @@ function Projects() {
         <h2 id="projects-title" className="projects__title">
           Projects
         </h2>
-        <p className="projects__count">{count}</p>
+        <p className="projects__count">{countLabel}</p>
       </div>
 
       {projects.map((project) => (
